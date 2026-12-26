@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact form example</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 1rem/1.6 system-ui, sans-serif; padding: 1rem; margin: 0; background: #f8fafc; color: #172033; }
+    main { max-width: 34rem; margin: 3rem auto; padding: 1.5rem; border: 1px solid #dce2ea; border-radius: 12px; background: white; }
+    h1 { margin: 0 0 .5rem; line-height: 1.2; }
+    label { display: block; font-weight: 600; margin-top: 1rem; }
+    input, textarea, button { font: inherit; }
+    input:not([hidden]), textarea { width: 100%; padding: .65rem; border: 1px solid #8290a3; border-radius: 6px; }
+    button { margin-top: 1rem; padding: .65rem 1rem; border: 0; background: #1e40af; color: white; border-radius: 6px; cursor: pointer; }
+    :focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact us</h1>
+    <p>Send a message using this example contact form.</p>
+    <!-- Local demo: /submit. For deployment, replace with your public Kioform submission URL. -->
+    <form action="/submit" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <input name="website_url" tabindex="-1" autocomplete="off" hidden>
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+</body>
+</html>
